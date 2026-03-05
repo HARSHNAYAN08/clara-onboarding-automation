@@ -1,0 +1,31 @@
+{
+    "account_id": "975518882",
+    "company_name": "Ben's Electric Solutions Team",
+    "business_hours": {
+        "days": null,
+        "start": null,
+        "end": null,
+        "timezone": "MST"
+    },
+    "office_address": "17119 Sundown Road, SE Calgary, Alberta",
+    "services_supported": [
+        "EV Chargers",
+        "Hot Tubs",
+        "Panel Changes",
+        "Troubleshooting"
+    ],
+    "emergency_definition": [],
+    "emergency_routing_rules": null,
+    "non_emergency_routing_rules": null,
+    "call_transfer_rules": {
+        "timeout": 60,
+        "fallback": null
+    },
+    "integration_constraints": [],
+    "questions_or_unknowns": [
+        "Specific closing hours",
+        "Service fees",
+        "Emergency partners"
+    ],
+    "notes": ""
+}

@@ -1,0 +1,30 @@
+{
+    "account_id": "975518882",
+    "company_name": "Ben's Electric Solutions Team",
+    "business_hours": {
+        "days": "Mon-Fri",
+        "start": "8:30 AM",
+        "end": "5:00 PM",
+        "timezone": "MST"
+    },
+    "office_address": "17119 Sundown Road, SE Calgary, Alberta",
+    "services_supported": [
+        "EV Chargers",
+        "Hot Tubs",
+        "Panel Changes",
+        "Troubleshooting"
+    ],
+    "emergency_definition": [
+        "G&M Pressure Washing gas station calls"
+    ],
+    "emergency_routing_rules": null,
+    "non_emergency_routing_rules": null,
+    "call_transfer_rules": {
+        "timeout": 60,
+        "fallback": null
+    },
+    "integration_constraints": [],
+    "questions_or_unknowns": [],
+    "notes": "",
+    "service_fees": "$115 call-out, $98/hr"
+}
